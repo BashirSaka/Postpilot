@@ -1,0 +1,4 @@
+export { default as Button } from "./button/Button";
+export { default as Navbar } from "./navbar/Navbar";
+export { default as Hero } from "./hero/Hero";
+export {default as Section1} from "./section1/Section1"
