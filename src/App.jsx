@@ -1,4 +1,4 @@
-import { Navbar, Hero, Section1 } from "./Components";
+import { Navbar, Hero, Section1, Section2 } from "./Components";
 import './App.css'
 
 function App() {
@@ -8,6 +8,7 @@ function App() {
       <Navbar />
       <Hero />
       <Section1 />
+      <Section2 />
     </div>
   );
 }
