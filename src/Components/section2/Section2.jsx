@@ -1,6 +1,7 @@
 import Quote1 from "../../assets/Quote1.png";
 import Quote2 from "../../assets/Quote2.png";
 import Quote3 from "../../assets/Quote3.png";
+import Button from "../button/Button";
 export default function Section2(){
     return (
       <section className="bg-[#FDF3EA]">
@@ -68,6 +69,10 @@ export default function Section2(){
             className="w-96 pt-6"
             alt="review from people in quotes surrounded with grey color borders"
           />
+          {/* Button */}
+          <div className="pt-6 md:pt-12 pb-18">
+            <Button text="TRYING IS RISK FREE" className="bg-[#FF6D2C]" />
+          </div>
         </div>
       </section>
     );
