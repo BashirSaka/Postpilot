@@ -5,8 +5,8 @@ import CardImage4 from "../../assets/CardImage4.png";
 import CardImage5 from "../../assets/CardImage5.png";
 import CardImage6 from "../../assets/CardImage6.png";
 export default function Section3() {
-    return (
-      <section className="bg-white pt-18 px-8">
+  return (
+    <section className="bg-white pt-18 px-8 md:pb-18">
         {/* Heading text */}
         <div className="text-center flex flex-wrap flex-col">
           <h1 className="font-bold text-5xl">Everything your brand needs to</h1>
@@ -110,5 +110,5 @@ export default function Section3() {
           </div>
         </div>
       </section>
-    );
+  );
 }
