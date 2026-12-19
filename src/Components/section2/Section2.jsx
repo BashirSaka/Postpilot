@@ -9,7 +9,7 @@ export default function Section2(){
         <div className="">
           <h1 className="text-2xl flex-wrap pt-16 md:pt-20 md:text-5xl font-bold text-center md:leading-[50px]">
             PostPilot makes it a{" "}
-            <span className="font-grace font-thin text-[#009387]">cinch</span>{" "}
+            <span className="font-grace font-normal text-[#009387]">cinch</span>{" "}
             to <br />
             send personalized, profit- <br />
             generating postcards.
@@ -18,7 +18,7 @@ export default function Section2(){
         {/* Ist div */}
         <div className="w-full px-6 md:w-1/2 pt-12 md:pt-38 md:pl-[75px] md:pr-[75px]">
           <h2 className="font-bold text-5xl">
-            <span className="font-grace font-thin text-[#009387]">
+            <span className="font-grace font-normal text-[#009387]">
               Powerful
             </span>{" "}
             <br /> acquisition <br /> & retention
@@ -37,7 +37,7 @@ export default function Section2(){
         {/* Block sits on the right half on desktop, full width on mobile */}
         <div className="w-full px-6  md:w-1/2 md:ml-auto pt-8 md:pt-28 flex flex-col items-start">
           <h2 className="font-bold text-4xl md:text-5xl leading-tight">
-            <span className="font-grace font-thin text-[#009387]">
+            <span className="font-grace font-normal text-[#009387]">
               Fight back
             </span>{" "}
             against iOS updates, jacked-up <br /> CPCs &amp; spam folders
@@ -58,7 +58,7 @@ export default function Section2(){
         <div className="w-full px-6 md:w-1/2 pt-12 md:pt-38 md:pl-[75px] md:pr-[75px]">
           <h2 className="font-bold text-5xl">
             Done for{" "}
-            <span className="font-grace font-thin text-[#009387]">you</span>
+            <span className="font-grace font-normal text-[#009387]">you</span>
           </h2>
           <p className="text-[#58595D] pt-6">
             From design & strategy to stamp-licking, our ecom experts help you

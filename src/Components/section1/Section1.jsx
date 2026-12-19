@@ -1,12 +1,12 @@
 import Percentage from "../../assets/Percentage.webp.png";
 export default function Section1() {
     return (
-      <section className="bg-[#F3FAFA] pt-18">
+      <section className="bg-[#F3FAFA] pt-18 px-4 md:px-12" id="career">
         {/* header container */}
         <div className="px-8 bg-[#F3FAFA] flex items-center justify-center text-center">
           <h1 className="font-bold text-5xl items-center mt-6 flex-wrap">
             Why use direct mail? <br /> It{" "}
-            <span className="font-grace text-[#009387] font-thin">works</span>{" "}
+            <span className="font-grace text-[#009387] font-normal">works</span>{" "}
             like crazy.
           </h1>
         </div>

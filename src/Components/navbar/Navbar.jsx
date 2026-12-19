@@ -34,15 +34,27 @@ function NavItems({ onLinkClick }) {
         <select
           className="outline-none cursor-pointer hover:text-[#02A99B]"
           name="Company"
+          defaultValue=""
+          onChange={(e) => {
+            if (e.target.value) {
+              document
+                .getElementById("contact")
+                ?.scrollIntoView({ behavior: "smooth" });
+              e.target.value = ""; // reset so the same option can be picked again
+              onLinkClick?.(); // closes the mobile menu (does nothing on desktop)
+            }
+          }}
         >
           <option value="" disabled hidden>
             Company
           </option>
-          <option value="About Us">About Us</option>
+          <option value="About Us"> About Us</option>
           <option value="Contacts">Contacts</option>
         </select>
       </li>
-      <li className="hover:text-[#02A99B]">Pricing</li>
+      <li className="hover:text-[#02A99B]">
+        <a href="#pricing">Pricing</a>
+      </li>
     </>
   );
 }
@@ -56,7 +68,7 @@ function AuthButtons() {
       />
       <Button
         text="Create free account"
-        className="bg-orange-500 hover:-skew-x-3 active:skew-x-3"
+        className="bg-orange-500 text-white hover:-skew-x-3 active:skew-x-3"
       />
     </>
   );
@@ -67,7 +79,7 @@ export default function Navbar() {
 
   return (
     <header className="bg-white mt-[15px]">
-      <nav className="flex items-center justify-between px-8 py-2">
+      <nav className="flex items-center justify-between px-4 md:px-12 py-2">
         {/* Logo */}
         <img
           src={logoImage}

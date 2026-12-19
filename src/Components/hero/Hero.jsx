@@ -61,7 +61,7 @@ export default function Hero() {
         <div className="flex flex-wrap justify-center pt-12 md:pt-22 text-center">
           <h1 className="font-bold text-4xl md:text-6xl">
             Trusted by thousands <br className="hidden md:block" /> of top DTC{" "}
-            <span className="font-grace font-thin text-[#009387]">brands.</span>
+            <span className="font-grace font-normal text-[#009387]">brands.</span>
           </h1>
         </div>
         {/* Cards */}
