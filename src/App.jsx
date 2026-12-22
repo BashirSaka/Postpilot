@@ -1,73 +1,46 @@
-import { useEffect, useState } from "react";
-import {
-  Navbar,
-  Hero,
-  Section1,
-  Section2,
-  Section3,
-  Section4,
-  Section5,
-  Section6,
-  Section7,
-  Footer,
-  Login,
-} from "./Components";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+
+import MainLayout from "./layouts/MainLayout";
+import AuthLayout from "./layouts/AuthLayout";
+
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+import Pricing from "./pages/Pricing";
+import Blog from "./pages/Blog";
+import Guides from "./pages/Guides";
+import BlogDetails from "./pages/BlogDetails";
+import LoginPage from "./pages/LoginPage";
+
+
 import "./App.css";
 
-function isLoginRoute() {
-  return (
-    window.location.hash === "#/login" ||
-    window.location.hash === "#login" ||
-    window.location.pathname === "/login"
-  );
-}
-
 function App() {
-  const [showLogin, setShowLogin] = useState(isLoginRoute);
-
-  useEffect(() => {
-    function handleRouteChange() {
-      const onLogin = isLoginRoute();
-      setShowLogin(onLogin);
-      if (onLogin) {
-        window.scrollTo(0, 0);
-      }
-    }
-
-    window.addEventListener("hashchange", handleRouteChange);
-    window.addEventListener("popstate", handleRouteChange);
-    return () => {
-      window.removeEventListener("hashchange", handleRouteChange);
-      window.removeEventListener("popstate", handleRouteChange);
-    };
-  }, []);
-
-  function handleBackHome() {
-    if (window.location.pathname === "/login") {
-      window.history.pushState(null, "", "/");
-    }
-    window.location.hash = "";
-    setShowLogin(false);
-    window.scrollTo(0, 0);
-  }
-
-  if (showLogin) {
-    return <Login onBackHome={handleBackHome} />;
-  }
-
   return (
-    <div>
-      <Navbar />
-      <Hero />
-      <Section1 />
-      <Section2 />
-      <Section3 />
-      <Section4 />
-      <Section5 />
-      <Section6 />
-      <Section7 />
-      <Footer />
-    </div>
+    <BrowserRouter>
+      <Routes>
+        {/* Pages with Navbar and Footer */}
+        <Route element={<MainLayout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/pricing" element={<Pricing />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/guides" element={<Guides />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:slug" element={<BlogDetails />} />
+        </Route>
+
+        {/* Authentication pages without Navbar and Footer */}
+        <Route element={<AuthLayout />}>
+          <Route path="/login" element={<LoginPage />} />
+          <Route path="/signup" element={<LoginPage />} />
+        </Route>
+
+        {/* Redirect unknown routes */}
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

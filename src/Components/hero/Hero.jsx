@@ -33,7 +33,7 @@ export default function Hero() {
             <div className="w-fit flex flex-col gap-6">
               <Button
                 text="TRY IT RISK-FREE"
-                className="bg-orange-500 text-xs text-white hover:-skew-x-6 active:skew-x-6"
+                className="bg-orange-600 text-xs text-white hover:-skew-x-6 active:skew-x-6"
               />
               <div className="mb-4">
                 <img
