@@ -2,14 +2,24 @@ import Quote1 from "../../assets/Quote1.png";
 import Quote2 from "../../assets/Quote2.png";
 import Quote3 from "../../assets/Quote3.png";
 import Button from "../button/Button";
+import TextType from "../TextType";
 export default function Section2(){
     return (
       <section className="bg-[#FDF3EA]">
         {/* Heading text */}
         <div className="">
           <h1 className="text-2xl flex-wrap pt-16 md:pt-20 md:text-5xl font-bold text-center md:leading-[50px]">
-            PostPilot makes it a{" "}
-            <span className="font-grace font-normal text-[#009387]">cinch</span>{" "}
+            PostPilot makes it a works{" "}
+            <TextType
+              as="span"
+              text={["cinch"]}
+              className="font-grace text-[#009387]"
+              typingSpeed={100}
+              deletingSpeed={60}
+              pauseDuration={1800}
+              showCursor={true}
+              cursorCharacter="|"
+            />{" "}
             to <br />
             send personalized, profit- <br />
             generating postcards.
@@ -23,10 +33,18 @@ export default function Section2(){
             </span>{" "}
             <br /> acquisition <br /> & retention
           </h2>
-          <p className="text-[#58595D] pt-6">
-            Send one-off or triggered campaigns to customers <br /> & prospects.
-            Target email leads with MailMatch™.
-          </p>
+          <TextType
+            as="span"
+            text={[
+              "Send one-off or triggered campaigns to customers\n& prospects Target email leads with MailMatch™",
+            ]}
+            className="text-[#58595D] pt-6 whitespace-pre-line"
+            typingSpeed={100}
+            deletingSpeed={60}
+            pauseDuration={1800}
+            showCursor={true}
+            cursorCharacter="|"
+          />{" "}
           <img
             src={Quote2}
             className="w-96 pt-6"
@@ -42,12 +60,18 @@ export default function Section2(){
             </span>{" "}
             against iOS updates, jacked-up <br /> CPCs &amp; spam folders
           </h2>
-
-          <p className="text-[#58595D] pt-6 max-w-md">
-            Deliver your message to all of your customers — for less than the
-            cost of a click.
-          </p>
-
+          <TextType
+            as="span"
+            text={[
+              "Deliver your message to all of yourcustomers — for less\nthan the cost of a click.",
+            ]}
+            className="text-[#58595D] pt-6 whitespace-pre-line"
+            typingSpeed={100}
+            deletingSpeed={60}
+            pauseDuration={1800}
+            showCursor={true}
+            cursorCharacter="|"
+          />{" "}
           <img
             src={Quote1}
             className="w-full max-w-md pt-6"
@@ -60,10 +84,18 @@ export default function Section2(){
             Done for{" "}
             <span className="font-grace font-normal text-[#009387]">you</span>
           </h2>
-          <p className="text-[#58595D] pt-6">
-            From design & strategy to stamp-licking, our ecom experts help you
-            every step of the way.
-          </p>
+          <TextType
+            as="span"
+            text={[
+              "From design & strategy to stamp-licking, our ecom\nexperts help you every step of the way.",
+            ]}
+            className="text-[#58595D] pt-6 whitespace-pre-line"
+            typingSpeed={100}
+            deletingSpeed={60}
+            pauseDuration={1800}
+            showCursor={true}
+            cursorCharacter="|"
+          />{" "}
           <img
             src={Quote3}
             className="w-96 pt-6"

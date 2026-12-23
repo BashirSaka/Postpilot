@@ -1,6 +1,7 @@
 import Insight1 from "../../assets/Insight1.png"
 import Insight2 from "../../assets/Insight2.png"
 import Insight3 from "../../assets/Insight3.png"
+import TextType from "../TextType";
 export default function Section7() {
     return (
       <section className="bg-[#F3FAFA] pb-25">
@@ -10,9 +11,16 @@ export default function Section7() {
           <div>
             <p className="font-bold text-3xl md:text-5xl text-center pt-8 md:pt-16 pb-8">
               Latest trends &{" "}
-              <span className="font-grace font-normal text-[#009387]">
-                insights
-              </span>
+            <TextType
+                     as="span"
+                     text={["insights"]}
+                     className="font-grace text-[#009387]"
+                     typingSpeed={100}
+                     deletingSpeed={60}
+                     pauseDuration={1800}
+                     showCursor={true}
+                     cursorCharacter="|"
+                   />{" "}
             </p>
           </div>
           {/* Image container */}

@@ -4,7 +4,8 @@ import Collaborators from "../../assets/Collaborators.png";
 import StarImage2 from "../../assets/StarImage2.png";
 import PilotImage from "../../assets/PilotImage.png";
 import Button from "../button/Button";
-
+import TextType
+  from "../TextType";
 function CaseStudySection() {
   return (
     <section className="bg-[#EEECFF] pt-14 md:pt-20 pb-8 md:pb-12 px-4 sm:px-8 md:px-12">
@@ -23,9 +24,16 @@ function CaseStudySection() {
           <div className="w-full md:w-1/2 flex flex-col items-start gap-6">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-[#2E2F35]">
               How{" "}
-              <span className="font-grace font-normal text-[#009387]">
-                Obvi
-              </span>{" "}
+               <TextType
+                        as="span"
+                        text={["Obvi"]}
+                        className="font-grace text-[#009387]"
+                        typingSpeed={100}
+                        deletingSpeed={60}
+                        pauseDuration={1800}
+                        showCursor={true}
+                        cursorCharacter="|"
+                      />{" "}
               Drives <br className="hidden lg:block" />
               Profits with Hands- <br className="hidden lg:block" />
               Off Postcard <br className="hidden lg:block" />

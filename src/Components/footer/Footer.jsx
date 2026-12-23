@@ -102,7 +102,7 @@ export default function Footer() {
             <p>
               Printed with ❤️️️ at our facility in South <br /> Carolina.
             </p>
-            <a href="#" className="flex gap-1 border w-fit rounded-md shadow p-2">Back to top <ArrowUp/> </a>
+            <a href="#" className="flex gap-1 border w-fit rounded-md shadow p-2"><ArrowUp size={25}/> </a>
           </div>
         </div>
 

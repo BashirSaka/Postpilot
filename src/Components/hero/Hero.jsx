@@ -9,7 +9,8 @@ import Third from "../../assets/Third.png";
 import Thirdbelow from "../../assets/Thirdbelow.png";
 import Fourth from "../../assets/Fourth.png";
 import Fourthbelow from "../../assets/Fourthbelow.png";
-
+import AnimatedContent from "../AnimatedContent";
+import TextType from "../TextType";
 export default function Hero() {
   return (
     <>
@@ -20,8 +21,17 @@ export default function Hero() {
           <div>
             <p className="text-4xl md:text-6xl font-bold mb-4 mt-8 md:mt-16">
               Meet your <br className="hidden md:block" />{" "}
-              <span className="font-grace text-[#009387]">favorite</span> new
-              (old)
+              <TextType
+                as="span"
+                text={["favorite", "go-to", "best"]}
+                className="font-grace text-[#009387]"
+                typingSpeed={100}
+                deletingSpeed={60}
+                pauseDuration={1800}
+                showCursor={true}
+                cursorCharacter="|"
+              />{" "}
+              new new (old)
               <br className="hidden md:block" /> marketing channel.
             </p>
             <p className="mb-10 md:mb-14 text-[#58595D]">
@@ -33,7 +43,7 @@ export default function Hero() {
             <div className="w-fit flex flex-col gap-6">
               <Button
                 text="TRY IT RISK-FREE"
-                className="bg-orange-600 text-xs text-white hover:-skew-x-6 active:skew-x-6"
+                className="bg-orange-600 text-xs text-white"
               />
               <div className="mb-4">
                 <img
@@ -61,27 +71,38 @@ export default function Hero() {
         <div className="flex flex-wrap justify-center pt-12 md:pt-22 text-center">
           <h1 className="font-bold text-4xl md:text-6xl">
             Trusted by thousands <br className="hidden md:block" /> of top DTC{" "}
-            <span className="font-grace font-normal text-[#009387]">brands.</span>
+            <span className="font-grace font-normal text-[#009387]">
+              brands.
+            </span>
           </h1>
         </div>
         {/* Cards */}
+        {/* Cards */}
         <div className="flex flex-col px-2 md:flex-row items-center md:items-start gap-12 pt-12">
-          <div className="flex flex-col items-center gap-6">
-            <img src={First} className="w-84 md:w-full" alt="" />
-            <img src={Firstbelow} className="w-[184.53px] h-[32px] " alt="" />
-          </div>
-          <div className="flex flex-col items-center gap-6">
-            <img src={Second} className="w-84 md:w-full" alt="" />
-            <img src={Secondbelow} className="w-[235.03px] h-[32px]" alt="" />
-          </div>
-          <div className="flex flex-col items-center gap-6">
-            <img src={Third} className="w-84 md:w-full" alt="" />
-            <img src={Thirdbelow} className="w-[166px] h-[32px]" alt="" />
-          </div>
-          <div className="flex flex-col items-center gap-6">
-            <img src={Fourth} className="w-84 md:w-full" alt="" />
-            <img src={Fourthbelow} className="w-[60.5px] h-[32px]" alt="" />
-          </div>
+          <AnimatedContent delay={0}>
+            <div className="flex flex-col items-center gap-6 transition duration-300 hover:-translate-y-2">
+              <img src={First} className="w-84 md:w-full" alt="" />
+              <img src={Firstbelow} className="w-[184.53px] h-[32px] " alt="" />
+            </div>
+          </AnimatedContent>
+          <AnimatedContent delay={0.15}>
+            <div className="flex flex-col items-center gap-6 transition duration-300 hover:-translate-y-2">
+              <img src={Second} className="w-84 md:w-full" alt="" />
+              <img src={Secondbelow} className="w-[235.03px] h-[32px]" alt="" />
+            </div>
+          </AnimatedContent>
+          <AnimatedContent delay={0.3}>
+            <div className="flex flex-col items-center gap-6 transition duration-300 hover:-translate-y-2">
+              <img src={Third} className="w-84 md:w-full" alt="" />
+              <img src={Thirdbelow} className="w-[166px] h-[32px]" alt="" />
+            </div>
+          </AnimatedContent>
+          <AnimatedContent delay={0.45}>
+            <div className="flex flex-col items-center gap-6 transition duration-300 hover:-translate-y-2">
+              <img src={Fourth} className="w-84 md:w-full" alt="" />
+              <img src={Fourthbelow} className="w-[60.5px] h-[32px]" alt="" />
+            </div>
+          </AnimatedContent>
         </div>
       </section>
     </>
