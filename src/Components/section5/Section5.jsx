@@ -26,13 +26,13 @@ export default function Section5() {
             <div className="flex w-max animate-marquee hover:[animation-play-state:paused] motion-reduce:animate-none">
               <img
                 src={CommentSection}
-                className="w-full md:w-[1200px] max-w-none shrink-0 pr-6 md:pr-10"
+                className="w-[700px] md:w-[1200px] max-w-none shrink-0 pr-6 md:pr-10"
                 alt="Customer comments about PostPilot"
               />
               {/* Second copy makes the loop seamless */}
               <img
                 src={CommentSection}
-                className="w-full md:w-[1200px] max-w-none shrink-0 pr-6 md:pr-10"
+                className="w-[700px] md:w-[1200px] max-w-none shrink-0 pr-6 md:pr-10"
                 alt=""
                 aria-hidden="true"
               />
