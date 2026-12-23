@@ -98,7 +98,7 @@ export default function Navbar() {
   }
 
   return (
-    <header className="bg-white mt-[15px]">
+    <header className="sticky top-0 z-50 bg-white mt-[15px]">
       <nav className="flex items-center justify-between px-4 md:px-12 py-2">
         {/* Logo */}
         <Link to="/" onClick={closeMenu}>
